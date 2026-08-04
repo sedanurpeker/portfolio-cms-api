@@ -1,0 +1,15 @@
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\bin\Debug\net9.0\Portfolio.Application.deps.json
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\bin\Debug\net9.0\Portfolio.Application.dll
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\bin\Debug\net9.0\Portfolio.Application.pdb
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\bin\Debug\net9.0\Portfolio.Domain.dll
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\bin\Debug\net9.0\Portfolio.Domain.pdb
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfolio.Application.csproj.AssemblyReference.cache
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfolio.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfolio.Application.AssemblyInfoInputs.cache
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfolio.Application.AssemblyInfo.cs
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfolio.Application.csproj.CoreCompileInputs.cache
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfoli.B086831A.Up2Date
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfolio.Application.dll
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\refint\Portfolio.Application.dll
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\Portfolio.Application.pdb
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\obj\Debug\net9.0\ref\Portfolio.Application.dll

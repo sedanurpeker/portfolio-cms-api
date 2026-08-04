@@ -1,0 +1,11 @@
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\bin\Debug\net9.0\Portfolio.Domain.deps.json
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\bin\Debug\net9.0\Portfolio.Domain.dll
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\bin\Debug\net9.0\Portfolio.Domain.pdb
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\Portfolio.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\Portfolio.Domain.AssemblyInfoInputs.cache
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\Portfolio.Domain.AssemblyInfo.cs
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\Portfolio.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\Portfolio.Domain.dll
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\refint\Portfolio.Domain.dll
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\Portfolio.Domain.pdb
+C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Domain\obj\Debug\net9.0\ref\Portfolio.Domain.dll

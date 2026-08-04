@@ -1,0 +1,189 @@
+2026-08-04 14:53:28.693 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:28.752 +03:00 [DBG] Hosting started
+2026-08-04 14:53:28.904 +03:00 [WRN] Handled ValidationException as HTTP 400
+Portfolio.Application.Common.Exceptions.ValidationException: One or more validation failures occurred.
+   at Portfolio.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Common\Behaviors\ValidationBehavior.cs:line 45
+   at Portfolio.Api.Controllers.ProjectsController.Create(CreateProjectRequest request, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Controllers\ProjectsController.cs:line 35
+   at lambda_method75(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Portfolio.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Middleware\ExceptionHandlingMiddleware.cs:line 32
+2026-08-04 14:53:28.934 +03:00 [INF] HTTP POST /api/v1/projects responded 400 in 101.4759 ms
+2026-08-04 14:53:28.960 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:28.961 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:28.961 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:28.961 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:28.988 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:29.001 +03:00 [DBG] Hosting started
+2026-08-04 14:53:29.015 +03:00 [INF] Handling GetProjectsQuery
+2026-08-04 14:53:29.016 +03:00 [INF] Handled GetProjectsQuery in 1ms
+2026-08-04 14:53:29.024 +03:00 [INF] HTTP GET /api/v1/projects responded 200 in 15.0105 ms
+2026-08-04 14:53:29.030 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:29.030 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:29.030 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:29.030 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:29.042 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:29.049 +03:00 [DBG] Hosting started
+2026-08-04 14:53:29.057 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.065 +03:00 [INF] Handled CreateProjectCommand in 7ms
+2026-08-04 14:53:29.069 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 17.1164 ms
+2026-08-04 14:53:29.074 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:29.074 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:29.074 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:29.074 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:29.086 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:29.094 +03:00 [DBG] Hosting started
+2026-08-04 14:53:29.101 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.101 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:29.102 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 5.1127 ms
+2026-08-04 14:53:29.108 +03:00 [INF] Handling GetProjectsQuery
+2026-08-04 14:53:29.109 +03:00 [INF] Handled GetProjectsQuery in 0ms
+2026-08-04 14:53:29.110 +03:00 [INF] HTTP GET /api/v1/projects responded 200 in 4.4399 ms
+2026-08-04 14:53:29.114 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:29.114 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:29.114 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:29.114 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:29.123 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:29.131 +03:00 [DBG] Hosting started
+2026-08-04 14:53:29.137 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.137 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:29.138 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 4.3034 ms
+2026-08-04 14:53:29.142 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.142 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:29.143 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 1.1603 ms
+2026-08-04 14:53:29.147 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.148 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:29.148 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 2.9344 ms
+2026-08-04 14:53:29.149 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.149 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:29.149 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 0.7150 ms
+2026-08-04 14:53:29.150 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.150 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:29.150 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 0.4777 ms
+2026-08-04 14:53:29.151 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:29.151 +03:00 [WRN] Handled ConflictException as HTTP 409
+Portfolio.Application.Common.Exceptions.ConflictException: Unable to generate a unique slug for 'duplicate-project' after 5 attempts.
+   at Portfolio.Application.Projects.Commands.CreateProject.CreateProjectCommandHandler.ResolveUniqueSlugAsync(String baseSlug, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Projects\Commands\CreateProject\CreateProjectCommandHandler.cs:line 53
+   at Portfolio.Application.Projects.Commands.CreateProject.CreateProjectCommandHandler.Handle(CreateProjectCommand request, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Projects\Commands\CreateProject\CreateProjectCommandHandler.cs:line 28
+   at Portfolio.Application.Common.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Common\Behaviors\LoggingBehavior.cs:line 39
+   at Portfolio.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Common\Behaviors\ValidationBehavior.cs:line 48
+   at Portfolio.Api.Controllers.ProjectsController.Create(CreateProjectRequest request, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Controllers\ProjectsController.cs:line 35
+   at lambda_method151(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Portfolio.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Middleware\ExceptionHandlingMiddleware.cs:line 32
+2026-08-04 14:53:29.154 +03:00 [INF] HTTP POST /api/v1/projects responded 409 in 3.7158 ms
+2026-08-04 14:53:29.156 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:29.156 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:29.156 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.320 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:47.375 +03:00 [DBG] Hosting started
+2026-08-04 14:53:47.481 +03:00 [WRN] Handled ValidationException as HTTP 400
+Portfolio.Application.Common.Exceptions.ValidationException: One or more validation failures occurred.
+   at Portfolio.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Common\Behaviors\ValidationBehavior.cs:line 45
+   at Portfolio.Api.Controllers.ProjectsController.Create(CreateProjectRequest request, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Controllers\ProjectsController.cs:line 35
+   at lambda_method47(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Portfolio.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Middleware\ExceptionHandlingMiddleware.cs:line 32
+2026-08-04 14:53:47.505 +03:00 [INF] HTTP POST /api/v1/projects responded 400 in 70.9110 ms
+2026-08-04 14:53:47.531 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.531 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.532 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.532 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.550 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:47.560 +03:00 [DBG] Hosting started
+2026-08-04 14:53:47.572 +03:00 [INF] Handling GetProjectsQuery
+2026-08-04 14:53:47.574 +03:00 [INF] Handled GetProjectsQuery in 1ms
+2026-08-04 14:53:47.581 +03:00 [INF] HTTP GET /api/v1/projects responded 200 in 13.9908 ms
+2026-08-04 14:53:47.587 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.587 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.587 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.587 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.595 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:47.601 +03:00 [DBG] Hosting started
+2026-08-04 14:53:47.609 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.615 +03:00 [INF] Handled CreateProjectCommand in 6ms
+2026-08-04 14:53:47.619 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 14.7853 ms
+2026-08-04 14:53:47.623 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.623 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.623 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.624 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.633 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:47.638 +03:00 [DBG] Hosting started
+2026-08-04 14:53:47.643 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.643 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:47.644 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 3.7690 ms
+2026-08-04 14:53:47.649 +03:00 [INF] Handling GetProjectsQuery
+2026-08-04 14:53:47.649 +03:00 [INF] Handled GetProjectsQuery in 0ms
+2026-08-04 14:53:47.650 +03:00 [INF] HTTP GET /api/v1/projects responded 200 in 2.6397 ms
+2026-08-04 14:53:47.652 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.652 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.652 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.652 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.661 +03:00 [DBG] Hosting starting
+2026-08-04 14:53:47.666 +03:00 [DBG] Hosting started
+2026-08-04 14:53:47.671 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.671 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:47.671 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 3.2650 ms
+2026-08-04 14:53:47.673 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.674 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:47.674 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 1.5796 ms
+2026-08-04 14:53:47.677 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.677 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:47.677 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 1.2591 ms
+2026-08-04 14:53:47.677 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.677 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:47.677 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 0.2959 ms
+2026-08-04 14:53:47.678 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.678 +03:00 [INF] Handled CreateProjectCommand in 0ms
+2026-08-04 14:53:47.678 +03:00 [INF] HTTP POST /api/v1/projects responded 201 in 0.3605 ms
+2026-08-04 14:53:47.678 +03:00 [INF] Handling CreateProjectCommand
+2026-08-04 14:53:47.679 +03:00 [WRN] Handled ConflictException as HTTP 409
+Portfolio.Application.Common.Exceptions.ConflictException: Unable to generate a unique slug for 'duplicate-project' after 5 attempts.
+   at Portfolio.Application.Projects.Commands.CreateProject.CreateProjectCommandHandler.ResolveUniqueSlugAsync(String baseSlug, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Projects\Commands\CreateProject\CreateProjectCommandHandler.cs:line 53
+   at Portfolio.Application.Projects.Commands.CreateProject.CreateProjectCommandHandler.Handle(CreateProjectCommand request, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Projects\Commands\CreateProject\CreateProjectCommandHandler.cs:line 28
+   at Portfolio.Application.Common.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Common\Behaviors\LoggingBehavior.cs:line 39
+   at Portfolio.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Application\Common\Behaviors\ValidationBehavior.cs:line 48
+   at Portfolio.Api.Controllers.ProjectsController.Create(CreateProjectRequest request, CancellationToken cancellationToken) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Controllers\ProjectsController.cs:line 35
+   at lambda_method106(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Portfolio.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in C:\Users\sedan\Downloads\portfolio-baseline-v3-final-fix\backend\src\Portfolio.Api\Middleware\ExceptionHandlingMiddleware.cs:line 32
+2026-08-04 14:53:47.681 +03:00 [INF] HTTP POST /api/v1/projects responded 409 in 2.8470 ms
+2026-08-04 14:53:47.682 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.682 +03:00 [DBG] Hosting stopped
+2026-08-04 14:53:47.682 +03:00 [DBG] Hosting stopping
+2026-08-04 14:53:47.682 +03:00 [DBG] Hosting stopped
