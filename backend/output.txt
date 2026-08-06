@@ -1,0 +1,9 @@
+[14:56:59 DBG] Hosting starting
+[14:56:59 INF] Now listening on: http://localhost:5000
+[14:56:59 INF] Application started. Press Ctrl+C to shut down.
+[14:56:59 INF] Hosting environment: Development
+[14:56:59 INF] Content root path: C:\Users\sedan\Downloads\portfolio-phase6-batch2-projects-page\backend\src\Portfolio.Api
+[14:56:59 DBG] Hosting started
+[14:57:23 INF] Application is shutting down...
+[14:57:23 DBG] Hosting stopping
+[14:57:23 DBG] Hosting stopped

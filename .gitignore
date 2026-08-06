@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+*.user
+logs/
+backend/**/*.log
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/.env*.local
+
+# Environment secrets — never commit real values
+.env
+
+# IDE
+.vs/
+.idea/
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-repo-tooling",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Repo-wide Git hooks and commit conventions. Not an application package — see /frontend for the actual Next.js app.",
+  "scripts": {
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "9.1.7",
+    "lint-staged": "17.3.0",
+    "@commitlint/cli": "21.2.1",
+    "@commitlint/config-conventional": "21.2.0"
+  },
+  "lint-staged": {
+    "frontend/**/*.{ts,tsx}": [
+      "npm --prefix frontend run lint -- --fix",
+      "npm --prefix frontend run format"
+    ]
+  }
+}
