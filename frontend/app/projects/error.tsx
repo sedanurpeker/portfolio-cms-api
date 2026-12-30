@@ -22,8 +22,11 @@ export default function ProjectsError({
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
       <h1 className="mb-2 text-2xl font-bold">Something went wrong</h1>
-      <p className="mb-4 text-sm text-gray-600">We couldn&apos;t load the projects. Please try again.</p>
-      <button onClick={() => reset()} className="rounded border border-gray-300 px-4 py-2 text-sm">
+      <p className="mb-4 text-sm text-muted-foreground">We couldn&apos;t load the projects. Please try again.</p>
+      <button
+        onClick={() => reset()}
+        className="rounded border border-border px-4 py-2 text-sm transition-colors duration-150 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      >
         Try again
       </button>
     </main>
