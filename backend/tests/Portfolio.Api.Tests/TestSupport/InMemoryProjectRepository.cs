@@ -29,4 +29,9 @@ public class InMemoryProjectRepository : IProjectRepository
     {
         return Task.FromResult(_projects.Any(p => p.Slug == slug));
     }
+
+    public Task<Project?> GetBySlugAsync(string slug, CancellationToken cancellationToken = default)
+    {
+        return Task.FromResult(_projects.FirstOrDefault(p => p.Slug == slug));
+    }
 }

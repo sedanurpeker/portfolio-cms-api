@@ -8,11 +8,11 @@ namespace Portfolio.Api.Middleware;
 /// <summary>
 /// Catches every exception at the top of the pipeline and maps it to a consistent
 /// application/problem+json response, per ADR 0007's exception hierarchy:
-/// ValidationException -> 400, ConflictException -> 409, DomainException -> 422,
-/// anything unrecognized -> 500 (full detail logged server-side, generic message
-/// to the client). Also the single place that decides log level per exception type —
-/// see Phase 4's LoggingBehavior for why that responsibility lives here rather than
-/// being split across the pipeline.
+/// ValidationException -> 400, ConflictException -> 409, NotFoundException -> 404,
+/// DomainException -> 422, anything unrecognized -> 500 (full detail logged
+/// server-side, generic message to the client). Also the single place that decides
+/// log level per exception type — see Phase 4's LoggingBehavior for why that
+/// responsibility lives here rather than being split across the pipeline.
 /// </summary>
 public class ExceptionHandlingMiddleware
 {
@@ -43,6 +43,7 @@ public class ExceptionHandlingMiddleware
         {
             ApplicationValidationException => (StatusCodes.Status400BadRequest, "Validation Failed"),
             ConflictException => (StatusCodes.Status409Conflict, "Conflict"),
+            NotFoundException => (StatusCodes.Status404NotFound, "Not Found"),
             DomainException => (StatusCodes.Status422UnprocessableEntity, "Unprocessable Entity"),
             _ => (StatusCodes.Status500InternalServerError, "An unexpected error occurred"),
         };
@@ -85,6 +86,7 @@ public class ExceptionHandlingMiddleware
         switch (statusCode)
         {
             case StatusCodes.Status400BadRequest:
+            case StatusCodes.Status404NotFound:
             case StatusCodes.Status409Conflict:
             case StatusCodes.Status422UnprocessableEntity:
                 // Expected-but-notable conditions, not bugs — see the Sprint 1 TDD's
