@@ -6,9 +6,9 @@ namespace Portfolio.Application.Common.Interfaces;
 /// Persistence contract for Project, defined here (Application) and implemented in
 /// Infrastructure — Application never references EF Core or MSSQL directly.
 ///
-/// Deliberately minimal: only the three operations Sprint 1 actually needs
-/// (create, list-all, slug-uniqueness check). See the Sprint 1 TDD's
-/// Backend/MediatR Design sections.
+/// Four operations: create, list-all, slug-uniqueness check, and lookup-by-slug
+/// (added Phase 6 Batch 5, for GetProjectBySlug). See the Sprint 1 TDD's
+/// Backend/MediatR Design sections for the original three.
 ///
 /// SlugExistsAsync lives here rather than in a dedicated ISlugUniquenessChecker
 /// because uniqueness is currently a single-entity, persistence-level question.
@@ -23,4 +23,6 @@ public interface IProjectRepository
     Task<IReadOnlyList<Project>> GetAllAsync(CancellationToken cancellationToken = default);
 
     Task<bool> SlugExistsAsync(string slug, CancellationToken cancellationToken = default);
+
+    Task<Project?> GetBySlugAsync(string slug, CancellationToken cancellationToken = default);
 }

@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from "vitest";
-import { getProjects, createProject } from "@/lib/api/projects";
+import { getProjects, getProjectBySlug, createProject } from "@/lib/api/projects";
 import { apiFetch } from "@/lib/api/client";
 import type { ProjectResponse } from "@/lib/types/project";
 
@@ -31,6 +31,32 @@ describe("getProjects", () => {
     const result = await getProjects();
 
     expect(result).toEqual([sampleProject]);
+  });
+});
+
+describe("getProjectBySlug", () => {
+  it("calls apiFetch with the correct path", async () => {
+    vi.mocked(apiFetch).mockResolvedValueOnce(sampleProject);
+
+    await getProjectBySlug("sample-project");
+
+    expect(apiFetch).toHaveBeenCalledWith("/api/v1/projects/sample-project");
+  });
+
+  it("URL-encodes the slug", async () => {
+    vi.mocked(apiFetch).mockResolvedValueOnce(sampleProject);
+
+    await getProjectBySlug("a slug/with special?chars");
+
+    expect(apiFetch).toHaveBeenCalledWith("/api/v1/projects/a%20slug%2Fwith%20special%3Fchars");
+  });
+
+  it("returns whatever apiFetch resolves with", async () => {
+    vi.mocked(apiFetch).mockResolvedValueOnce(sampleProject);
+
+    const result = await getProjectBySlug("sample-project");
+
+    expect(result).toEqual(sampleProject);
   });
 });
 

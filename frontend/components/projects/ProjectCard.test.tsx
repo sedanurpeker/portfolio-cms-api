@@ -36,4 +36,10 @@ describe("ProjectCard", () => {
 
     expect(screen.getByText("A description")).toBeInTheDocument();
   });
+
+  it("links the title to the project's detail page", () => {
+    render(<ProjectCard project={baseProject} />);
+
+    expect(screen.getByRole("link", { name: "My Project" })).toHaveAttribute("href", "/projects/my-project");
+  });
 });

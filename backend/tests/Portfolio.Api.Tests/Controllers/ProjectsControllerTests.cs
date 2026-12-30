@@ -102,4 +102,33 @@ public class ProjectsControllerTests : IDisposable
         body.Should().NotBeNull();
         body!.Should().ContainSingle(p => p.Slug == "listed-project");
     }
+
+    [Fact]
+    public async Task GetBySlug_WhenProjectExists_Returns200WithMatchingProject()
+    {
+        await _client.PostAsJsonAsync(
+            "/api/v1/projects",
+            new { title = "Detail Page Project", tagline = "A tagline", description = (string?)null });
+
+        var response = await _client.GetAsync("/api/v1/projects/detail-page-project");
+
+        response.StatusCode.Should().Be(HttpStatusCode.OK);
+
+        var body = await response.Content.ReadFromJsonAsync<ProjectResponse>();
+        body.Should().NotBeNull();
+        body!.Slug.Should().Be("detail-page-project");
+        body.Title.Should().Be("Detail Page Project");
+    }
+
+    [Fact]
+    public async Task GetBySlug_WhenProjectDoesNotExist_Returns404ProblemDetails()
+    {
+        var response = await _client.GetAsync("/api/v1/projects/does-not-exist");
+
+        response.StatusCode.Should().Be(HttpStatusCode.NotFound);
+
+        var problem = await response.Content.ReadFromJsonAsync<ProblemDetails>();
+        problem.Should().NotBeNull();
+        problem!.Status.Should().Be((int)HttpStatusCode.NotFound);
+    }
 }

@@ -6,6 +6,16 @@ export function getProjects(): Promise<ProjectResponse[]> {
 }
 
 /**
+ * Powers app/projects/[slug]/page.tsx. A 404 from the API surfaces as an
+ * ApiError with status 404 — the caller is responsible for mapping that to
+ * Next's notFound(), not this function (keeps this module free of any
+ * Next.js-specific concerns).
+ */
+export function getProjectBySlug(slug: string): Promise<ProjectResponse> {
+  return apiFetch<ProjectResponse>(`/api/v1/projects/${encodeURIComponent(slug)}`);
+}
+
+/**
  * Mirrors the backend's CreateProjectRequest contract (Portfolio.Api.Contracts.Projects).
  */
 export interface CreateProjectRequest {

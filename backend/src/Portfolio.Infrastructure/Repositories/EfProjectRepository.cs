@@ -45,4 +45,11 @@ public sealed class EfProjectRepository : IProjectRepository
             .AsNoTracking()
             .AnyAsync(p => p.Slug == slug, cancellationToken);
     }
+
+    public async Task<Project?> GetBySlugAsync(string slug, CancellationToken cancellationToken = default)
+    {
+        return await _dbContext.Projects
+            .AsNoTracking()
+            .FirstOrDefaultAsync(p => p.Slug == slug, cancellationToken);
+    }
 }

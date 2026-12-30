@@ -2,6 +2,7 @@ using MediatR;
 using Microsoft.AspNetCore.Mvc;
 using Portfolio.Api.Contracts.Projects;
 using Portfolio.Application.Projects.Dtos;
+using Portfolio.Application.Projects.Queries.GetProjectBySlug;
 using Portfolio.Application.Projects.Queries.GetProjects;
 
 namespace Portfolio.Api.Controllers;
@@ -35,8 +36,8 @@ public sealed class ProjectsController : ControllerBase
         var response = await _mediator.Send(command, cancellationToken);
 
         // Created(uri, value) sets Location without requiring a matching route to
-        // already exist — there's no GetBySlug endpoint yet, but this anticipates
-        // that shape rather than pointing Location at the list endpoint.
+        // already exist at the time this was written — GetBySlug (added Phase 6
+        // Batch 5) now fulfills exactly this URL shape.
         return Created($"api/v1/projects/{response.Slug}", response);
     }
 
@@ -45,6 +46,16 @@ public sealed class ProjectsController : ControllerBase
     public async Task<ActionResult<IReadOnlyList<ProjectResponse>>> GetAll(CancellationToken cancellationToken)
     {
         var response = await _mediator.Send(new GetProjectsQuery(), cancellationToken);
+
+        return Ok(response);
+    }
+
+    [HttpGet("{slug}")]
+    [ProducesResponseType(typeof(ProjectResponse), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<ActionResult<ProjectResponse>> GetBySlug(string slug, CancellationToken cancellationToken)
+    {
+        var response = await _mediator.Send(new GetProjectBySlugQuery(slug), cancellationToken);
 
         return Ok(response);
     }
